@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BASIC – 产品页 1.2</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.page{width:854px;}
+.tab-overlay{left:8.8%;right:8.8%;top:19%;background:#f2f1ef;padding-bottom:75px;}
+.tab-buttons .tab-btn{padding:6px 16px;font-size:11px;}
+.tab-panel{background:#fff;overflow:hidden;}
+.tab-panel img{width:100%;height:auto;}
+.tab-panel .cap{font-size:9px;font-weight:700;padding:6px 8px 0;color:#1a1a1a;}
+.tab-panels{gap:8px;}
+.grid-toggle{left:8.8%;right:8.8%;top:53.6%;height:16.8%;}
+</style>
+</head>
+<body>
+<div class="page">
+  <img class="bg" src="assets/p12.jpg" alt="BASIC product page">
+
+  <!-- 结构 Tab 切换 -->
+  <div class="tab-overlay">
+    <div class="tab-buttons">
+      <button class="tab-btn active" data-tab="carton">Kotak Karton Bergelombang</button>
+      <button class="tab-btn" data-tab="lipat">Kotak Lipat</button>
+    </div>
+    <div class="tab-desc" id="tabDesc">Kotak karton bergelombang dirancang untuk melindungi produk selama pengiriman, penyimpanan, dan pengiriman. BASIC menyediakan pilihan kertas kraft putih dan kraft cokelat, dengan struktur tiga dan lima lapis sesuai kebutuhan pengemasan.</div>
+    <div class="tab-panels active" id="panel-carton">
+      <div class="tab-panel"><img src="assets/tab1_kraft.jpg" alt="Pilihan Kertas Kraft Putih dan Kraft Cokelat"></div>
+      <div class="tab-panel"><img src="assets/tab2_ukuran.jpg" alt="Ukuran dan Dimensi yang Dapat Disesuaikan"></div>
+      <div class="tab-panel"><img src="assets/tab3_struktur.jpg" alt="Struktur Tiga Lapis dan Lima Lapis"></div>
+      <div class="tab-panel"><img src="assets/tab4_desain.jpg" alt="Pilihan Desain dan Pencetakan Kustom"></div>
+    </div>
+    <div class="tab-panels" id="panel-lipat" style="display:none">
+      <div class="tab-panel"><img src="assets/tab4_desain.jpg" alt="Pilihan Desain dan Pencetakan Kustom"></div>
+      <div class="tab-panel"><img src="assets/tab2_ukuran.jpg" alt="Ukuran dan Dimensi yang Dapat Disesuaikan"></div>
+      <div class="tab-panel"><img src="assets/tab1_kraft.jpg" alt="Pilihan Kertas Kraft Putih dan Kraft Cokelat"></div>
+      <div class="tab-panel"><img src="assets/tab3_struktur.jpg" alt="Struktur Tiga Lapis dan Lima Lapis"></div>
+    </div>
+  </div>
+
+  <!-- 产品展示板块：点击变红 -->
+  <div class="grid-toggle" id="gridToggle" title="点击切换背景色"></div>
+</div>
+<script>
+(function(){
+  var desc={
+    carton:'Kotak karton bergelombang dirancang untuk melindungi produk selama pengiriman, penyimpanan, dan pengiriman. BASIC menyediakan pilihan kertas kraft putih dan kraft cokelat, dengan struktur tiga dan lima lapis sesuai kebutuhan pengemasan.',
+    lipat:'Kotak lipat cocok untuk produk kebutuhan sehari-hari seperti kosmetik, makanan, dan elektronik. Tersedia pilihan desain dan pencetakan kustom sesuai kebutuhan produk Anda.'
+  };
+  document.querySelectorAll('.tab-btn').forEach(function(btn){
+    btn.onclick=function(){
+      document.querySelectorAll('.tab-btn').forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      document.querySelectorAll('.tab-panels').forEach(function(p){p.classList.remove('active');p.style.display='none';});
+      var panel=document.getElementById('panel-'+btn.dataset.tab);
+      panel.style.display='grid';panel.classList.add('active');
+      document.getElementById('tabDesc').textContent=desc[btn.dataset.tab];
+    };
+  });
+  document.getElementById('gridToggle').onclick=function(){this.classList.toggle('red');};
+})();
+</script>
+</body>
+</html>

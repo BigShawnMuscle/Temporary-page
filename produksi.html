@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BASIC – 生产页 1.3</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.page{width:705px;}
+.process-overlay{top:38.1%;height:12.5%;}
+.process-arrow{top:88%;}
+.process-arrow.prev{left:43%;}
+.process-arrow.next{right:43%;}
+.process-circle{width:14%;}
+.process-circle.center{width:22%;}
+</style>
+</head>
+<body>
+<div class="page">
+  <img class="bg" src="assets/p13.jpg" alt="BASIC production page">
+
+  <!-- 内部生产流程圆形轮播 -->
+  <div class="process-overlay">
+    <button class="process-arrow prev" id="procPrev" aria-label="previous">‹</button>
+    <div class="process-stage" id="procStage">
+      <div class="process-circle"><img src="assets/circle1.png" alt="Pencetakan"></div>
+      <div class="process-circle"><img src="assets/circle2.png" alt="Pemotongan Pola"></div>
+      <div class="process-circle center"><img src="assets/circle3.png" alt="Pembuatan Lipatan"></div>
+      <div class="process-circle"><img src="assets/circle4.png" alt="Pelipatan"></div>
+      <div class="process-circle"><img src="assets/circle5.png" alt="Perekatan"></div>
+    </div>
+    <button class="process-arrow next" id="procNext" aria-label="next">›</button>
+  </div>
+</div>
+<script>
+(function(){
+  var circles=[].slice.call(document.querySelectorAll('.process-circle'));
+  var center=2;
+  function render(){
+    circles.forEach(function(c,i){
+      c.classList.toggle('center',i===center);
+      c.style.order=(i-center+7)%5;
+    });
+  }
+  document.getElementById('procPrev').onclick=function(){center=(center+4)%5;render();};
+  document.getElementById('procNext').onclick=function(){center=(center+1)%5;render();};
+  circles.forEach(function(c,i){c.onclick=function(){center=i;render();};});
+  render();
+})();
+</script>
+</body>
+</html>

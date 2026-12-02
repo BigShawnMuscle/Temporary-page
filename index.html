@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BASIC – 首页 1.1</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+  <img class="bg" src="assets/p11.jpg" alt="BASIC homepage">
+
+  <!-- 第二屏：证言卡片轮播 -->
+  <div class="testimonial-overlay" id="testiOverlay">
+    <div class="testimonial-track" id="testiTrack">
+      <img src="assets/testimonial_cards.png" alt="testimonial cards">
+      <a class="card-link" style="left:5.4%;top:64%;width:19.5%;height:10%" href="produk.html" title="Jelajahi Produk Kemasan"></a>
+      <a class="card-link" style="left:76.8%;top:68%;width:20.5%;height:10%" href="produksi.html" title="Pelajari Kemampuan Produksi Kami"></a>
+    </div>
+  </div>
+  <button class="carousel-arrow prev" id="testiPrev" aria-label="previous">‹</button>
+  <button class="carousel-arrow next" id="testiNext" aria-label="next">›</button>
+
+  <!-- FAQ 常见问题 -->
+  <div class="faq-overlay">
+    <div class="faq-item open">
+      <button class="faq-q">Jenis produk kemasan apa saja yang diproduksi BASIC?<span class="faq-icon">×</span></button>
+      <div class="faq-a">BASIC memproduksi kotak karton bergelombang dan kotak lipat. Pilihan material, struktur, dan finishing dapat disesuaikan berdasarkan kebutuhan produk serta hasil evaluasi desain atau sampel pelanggan.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">Apakah BASIC menyediakan layanan kustomisasi kemasan?<span class="faq-icon">+</span></button>
+      <div class="faq-a"></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">Siapa yang dapat menggunakan layanan percetakan dan kemasan BASIC?<span class="faq-icon">+</span></button>
+      <div class="faq-a"></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">Apakah BASIC dapat menangani pesanan kemasan dalam jumlah besar?<span class="faq-icon">+</span></button>
+      <div class="faq-a"></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">Bagaimana cara meminta penawaran harga kemasan dari BASIC?<span class="faq-icon">+</span></button>
+      <div class="faq-a"></div>
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  // testimonial carousel
+  var track=document.getElementById('testiTrack');
+  var step=document.getElementById('testiOverlay').clientWidth/4;
+  var pos=0;
+  function render(){track.style.transform='translateX('+(-pos*step)+'px)';}
+  document.getElementById('testiPrev').onclick=function(){pos=Math.max(0,pos-1);render();};
+  document.getElementById('testiNext').onclick=function(){pos=Math.min(1,pos+1);render();};
+  // FAQ toggle
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.onclick=function(){
+      var item=btn.parentElement;
+      var wasOpen=item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(it){it.classList.remove('open');it.querySelector('.faq-icon').textContent='+';});
+      if(!wasOpen){item.classList.add('open');btn.querySelector('.faq-icon').textContent='×';}
+    };
+  });
+})();
+</script>
+</body>
+</html>
