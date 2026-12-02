@@ -3,66 +3,213 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BASIC – 首页 1.1</title>
+<title>BASIC — Kemasan Berkualitas untuk Berbagai Kebutuhan Bisnis</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="page">
-  <img class="bg" src="assets/p11.jpg" alt="BASIC homepage">
 
-  <!-- 第二屏：证言卡片轮播 -->
-  <div class="testimonial-overlay" id="testiOverlay">
-    <div class="testimonial-track" id="testiTrack">
-      <img src="assets/testimonial_cards.png" alt="testimonial cards">
-      <a class="card-link" style="left:5.4%;top:64%;width:19.5%;height:10%" href="produk.html" title="Jelajahi Produk Kemasan"></a>
-      <a class="card-link" style="left:76.8%;top:68%;width:20.5%;height:10%" href="produksi.html" title="Pelajari Kemampuan Produksi Kami"></a>
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a class="brand" href="index.html"><span class="logo-mark">B</span>BASIC<em>.</em></a>
+    <nav class="nav">
+      <a href="index.html" class="active">Beranda</a>
+      <a href="produk.html">Produk</a>
+      <a href="produksi.html">Produksi</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="nav-cta" href="#kontak">Hubungi Kami</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-bg" style="background-image:url('assets/p11_hero.jpg')"></div>
+  <div class="container hero-inner">
+    <span class="eyebrow">Solusi Kemasan Karton</span>
+    <h1>Kemasan Berkualitas untuk Berbagai Kebutuhan Bisnis</h1>
+    <p class="hero-lead">BASIC menyediakan kotak karton bergelombang dan kotak lipat dengan pilihan material, desain, dan proses finishing yang dapat disesuaikan dengan kebutuhan bisnis Anda.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="produk.html">Jelajahi Produk Kemasan</a>
+      <a class="btn btn-ghost" href="produksi.html">Lihat Kapabilitas Produksi</a>
     </div>
   </div>
-  <button class="carousel-arrow prev" id="testiPrev" aria-label="previous">‹</button>
-  <button class="carousel-arrow next" id="testiNext" aria-label="next">›</button>
+</section>
 
-  <!-- FAQ 常见问题 -->
-  <div class="faq-overlay">
-    <div class="faq-item open">
-      <button class="faq-q">Jenis produk kemasan apa saja yang diproduksi BASIC?<span class="faq-icon">×</span></button>
-      <div class="faq-a">BASIC memproduksi kotak karton bergelombang dan kotak lipat. Pilihan material, struktur, dan finishing dapat disesuaikan berdasarkan kebutuhan produk serta hasil evaluasi desain atau sampel pelanggan.</div>
-    </div>
-    <div class="faq-item">
-      <button class="faq-q">Apakah BASIC menyediakan layanan kustomisasi kemasan?<span class="faq-icon">+</span></button>
-      <div class="faq-a"></div>
-    </div>
-    <div class="faq-item">
-      <button class="faq-q">Siapa yang dapat menggunakan layanan percetakan dan kemasan BASIC?<span class="faq-icon">+</span></button>
-      <div class="faq-a"></div>
-    </div>
-    <div class="faq-item">
-      <button class="faq-q">Apakah BASIC dapat menangani pesanan kemasan dalam jumlah besar?<span class="faq-icon">+</span></button>
-      <div class="faq-a"></div>
-    </div>
-    <div class="faq-item">
-      <button class="faq-q">Bagaimana cara meminta penawaran harga kemasan dari BASIC?<span class="faq-icon">+</span></button>
-      <div class="faq-a"></div>
+<section class="section">
+  <div class="container">
+    <div class="grid grid-2" style="align-items:center;gap:50px;">
+      <div class="reveal">
+        <span class="eyebrow">Tentang BASIC</span>
+        <h2 class="h2">Mengapa Memilih <em>BASIC</em> untuk Solusi Kemasan Anda</h2>
+        <p class="lead">BASIC memproduksi kotak karton bergelombang dan kotak lipat untuk berbagai kebutuhan pengemasan, penyimpanan, dan distribusi produk. Tersedia pilihan kertas kraft putih dan kraft cokelat untuk kotak karton bergelombang, serta white board dan grey board untuk kotak lipat.</p>
+        <p class="lead">Pilihan finishing mencakup pencetakan fleksibel, laminasi, dan varnish untuk menghadirkan kemasan yang kokoh sekaligus menarik.</p>
+      </div>
+      <div class="reveal">
+        <img src="assets/p11_why.jpg" alt="Produksi kemasan BASIC" style="border-radius:var(--radius-lg);box-shadow:var(--shadow-lg);width:100%;height:380px;object-fit:cover;">
+      </div>
     </div>
   </div>
-</div>
+</section>
+
+<section class="section" style="background:var(--beige);">
+  <div class="container">
+    <div class="testi-wrap">
+      <div class="testi-head">
+        <div class="quote">&ldquo;</div>
+        <h2>Apa kata pelanggan kami</h2>
+        <div class="controls">
+          <button class="arrow-btn" id="testiPrev" aria-label="Sebelumnya">&#8249;</button>
+          <div class="progress-line"><span id="testiBar"></span></div>
+          <button class="arrow-btn" id="testiNext" aria-label="Berikutnya">&#8250;</button>
+        </div>
+      </div>
+      <div class="testi-viewport">
+        <div class="testi-track" id="testiTrack">
+          <article class="testi-card">
+            <p>BASIC memproduksi kotak karton bergelombang dan kotak lipat untuk berbagai kebutuhan pengemasan, penyimpanan, dan distribusi produk.</p>
+            <a class="testi-link" href="produk.html">Jelajahi Produk Kemasan &rarr;</a>
+            <div class="testi-author"><span class="avatar">P</span><div><div class="name">Pilihan Produk Kemasan</div><div class="role">Kategori Produk</div></div></div>
+          </article>
+          <article class="testi-card">
+            <p>Tersedia pilihan kertas kraft putih dan kraft cokelat untuk kotak karton bergelombang, serta white board dan grey board untuk kotak lipat. Pilihan finishing mencakup laminasi, varnish, dan pencetakan kustom.</p>
+            <div class="testi-author"><span class="avatar">M</span><div><div class="name">Pilihan Material &amp; Finishing</div><div class="role">Material</div></div></div>
+          </article>
+          <article class="testi-card">
+            <p>Kami mendukung kustomisasi ukuran, struktur, material, dan desain cetak berdasarkan kebutuhan pelanggan. Desain dan sampel dapat dikirimkan untuk evaluasi sebelum produksi.</p>
+            <div class="testi-author"><span class="avatar">K</span><div><div class="name">Kustomisasi Sesuai Kebutuhan</div><div class="role">Layanan</div></div></div>
+          </article>
+          <article class="testi-card">
+            <p>BASIC memiliki kemampuan produksi kotak karton bergelombang dan kotak lipat. Proses produksi kotak lipat mencakup pencetakan, pemotongan pola, hingga perakitan.</p>
+            <a class="testi-link" href="produksi.html">Pelajari Kemampuan Produksi Kami &rarr;</a>
+            <div class="testi-author"><span class="avatar">K</span><div><div class="name">Kemampuan Produksi Internal</div><div class="role">Produksi</div></div></div>
+          </article>
+          <article class="testi-card">
+            <p>Setiap produk memiliki kebutuhan kemasan yang berbeda. BASIC menawarkan layanan desain kemasan berdasarkan bahan, struktur, material, dan spesifikasi produksi yang beragam.</p>
+            <div class="testi-author"><span class="avatar">D</span><div><div class="name">Desain Kemasan Kustom</div><div class="role">Desain</div></div></div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="container">
+    <div class="center reveal">
+      <span class="eyebrow">Bantuan</span>
+      <h2 class="h2">Pertanyaan <em>Sering Diajukan</em></h2>
+      <p class="lead">Temukan jawaban atas pertanyaan umum tentang produk dan layanan kami</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item open">
+        <button class="faq-q">Jenis produk kemasan apa saja yang diproduksi BASIC?<span class="icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner">BASIC memproduksi kotak karton bergelombang dan kotak lipat. Pilihan material, struktur, dan finishing dapat disesuaikan berdasarkan kebutuhan produk serta hasil evaluasi desain atau sampel pelanggan.</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Apakah BASIC menyediakan layanan kustomisasi kemasan?<span class="icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner"></div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Siapa yang dapat menggunakan layanan pencetakan dan kemasan BASIC?<span class="icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner"></div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Apakah BASIC dapat menangani pesanan kemasan dalam jumlah besar?<span class="icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner"></div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Bagaimana cara meminta penawaran harga kemasan dari BASIC?<span class="icon">+</span></button>
+        <div class="faq-a"><div class="faq-a-inner"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="kontak">
+  <div class="container cta-inner" style="padding:70px 0;">
+    <div class="cta-text">
+      <span class="eyebrow" style="color:#ffb3c0;">Konsultasi</span>
+      <h2>Mari Wujudkan Solusi Kemasan yang Tepat untuk Bisnis Anda</h2>
+      <p>Baik untuk kotak karton bergelombang maupun kotak lipat dengan desain khusus, BASIC siap membantu mengevaluasi kebutuhan kemasan Anda dan mendiskusikan solusi yang sesuai. Hubungi tim kami untuk memulai konsultasi kebutuhan.</p>
+    </div>
+    <div class="cta-form">
+      <h3>Hubungi Tim Kami</h3>
+      <div class="form-field"><label>Nama Lengkap</label><input type="text" placeholder="Nama Anda"></div>
+      <div class="form-field"><label>Email</label><input type="email" placeholder="email@perusahaan.com"></div>
+      <div class="form-field"><label>Jenis Kebutuhan</label>
+        <select><option>Kotak Karton Bergelombang</option><option>Kotak Lipat</option><option>Keduanya</option></select>
+      </div>
+      <div class="form-field"><label>Pesan</label><textarea placeholder="Jelaskan kebutuhan kemasan Anda"></textarea></div>
+      <button class="btn btn-primary form-submit">Kirim Permintaan</button>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <a class="brand" href="index.html"><span class="logo-mark">B</span>BASIC<em>.</em></a>
+      <div class="footer-links">
+        <a href="index.html">Beranda</a>
+        <a href="produk.html">Produk</a>
+        <a href="produksi.html">Produksi</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 BASIC. PT BASIC INTERNATIONAL SUMATERA. Semua hak dilindungi.</div>
+  </div>
+</footer>
+
 <script>
+var _revs=document.querySelectorAll('.reveal');
+if('IntersectionObserver' in window){
+  _revs.forEach(function(el){el.classList.add('pre');});
+  var observer=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){if(e.isIntersecting){e.target.classList.remove('pre');e.target.classList.add('in');observer.unobserve(e.target);}});
+  },{threshold:.1});
+  _revs.forEach(function(el){observer.observe(el);});
+  setTimeout(function(){_revs.forEach(function(el){el.classList.remove('pre');el.classList.add('in');});},2000);
+}
+
 (function(){
-  // testimonial carousel
   var track=document.getElementById('testiTrack');
-  var step=document.getElementById('testiOverlay').clientWidth/4;
-  var pos=0;
-  function render(){track.style.transform='translateX('+(-pos*step)+'px)';}
-  document.getElementById('testiPrev').onclick=function(){pos=Math.max(0,pos-1);render();};
-  document.getElementById('testiNext').onclick=function(){pos=Math.min(1,pos+1);render();};
-  // FAQ toggle
-  document.querySelectorAll('.faq-q').forEach(function(btn){
-    btn.onclick=function(){
-      var item=btn.parentElement;
-      var wasOpen=item.classList.contains('open');
-      document.querySelectorAll('.faq-item').forEach(function(it){it.classList.remove('open');it.querySelector('.faq-icon').textContent='+';});
-      if(!wasOpen){item.classList.add('open');btn.querySelector('.faq-icon').textContent='×';}
-    };
+  var cards=track.children;
+  var card=cards[0];
+  var perView=3, idx=0;
+  function measure(){return card.getBoundingClientRect().width + 20;}
+  function render(){
+    var shift=idx*measure();
+    track.style.transform='translateX('+(-shift)+'px)';
+    var total=cards.length-perView;
+    document.getElementById('testiBar').style.left=(idx/total*67)+'%';
+  }
+  window.addEventListener('resize',render);
+  document.getElementById('testiNext').onclick=function(){idx=Math.min(cards.length-perView,idx+1);render();};
+  document.getElementById('testiPrev').onclick=function(){idx=Math.max(0,idx-1);render();};
+  render();
+})();
+
+(function(){
+  var items=document.querySelectorAll('.faq-item');
+  function closeAll(except){
+    items.forEach(function(it){
+      if(it!==except && it.classList.contains('open')){
+        it.classList.remove('open');
+        it.querySelector('.faq-a').style.maxHeight='0px';
+      }
+    });
+  }
+  items.forEach(function(item){
+    var btn=item.querySelector('.faq-q');
+    var ans=item.querySelector('.faq-a');
+    btn.addEventListener('click',function(){
+      var isOpen=item.classList.contains('open');
+      closeAll(item);
+      if(isOpen){item.classList.remove('open');ans.style.maxHeight='0px';}
+      else{item.classList.add('open');ans.style.maxHeight=ans.scrollHeight+'px';}
+    });
   });
+  var first=document.querySelector('.faq-item.open .faq-a');
+  if(first) first.style.maxHeight=first.scrollHeight+'px';
 })();
 </script>
 </body>

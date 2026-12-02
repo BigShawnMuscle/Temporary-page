@@ -3,65 +3,283 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BASIC – 产品页 1.2</title>
+<title>BASIC — Temukan Pilihan Produk Kemasan</title>
 <link rel="stylesheet" href="style.css">
-<style>
-.page{width:854px;}
-.tab-overlay{left:8.8%;right:8.8%;top:19%;background:#f2f1ef;padding-bottom:75px;}
-.tab-buttons .tab-btn{padding:6px 16px;font-size:11px;}
-.tab-panel{background:#fff;overflow:hidden;}
-.tab-panel img{width:100%;height:auto;}
-.tab-panel .cap{font-size:9px;font-weight:700;padding:6px 8px 0;color:#1a1a1a;}
-.tab-panels{gap:8px;}
-.grid-toggle{left:8.8%;right:8.8%;top:53.6%;height:16.8%;}
-</style>
 </head>
 <body>
-<div class="page">
-  <img class="bg" src="assets/p12.jpg" alt="BASIC product page">
 
-  <!-- 结构 Tab 切换 -->
-  <div class="tab-overlay">
-    <div class="tab-buttons">
-      <button class="tab-btn active" data-tab="carton">Kotak Karton Bergelombang</button>
-      <button class="tab-btn" data-tab="lipat">Kotak Lipat</button>
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a class="brand" href="index.html"><span class="logo-mark">B</span>BASIC<em>.</em></a>
+    <nav class="nav">
+      <a href="index.html">Beranda</a>
+      <a href="produk.html" class="active">Produk</a>
+      <a href="produksi.html">Produksi</a>
+      <a href="index.html#faq">FAQ</a>
+    </nav>
+    <a class="nav-cta" href="index.html#kontak">Hubungi Kami</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-bg" style="background-image:url('assets/p12_hero_photo.jpg')"></div>
+  <div class="container hero-inner">
+    <span class="eyebrow">Katalog Produk</span>
+    <h1>Temukan Pilihan Produk Kemasan BASIC</h1>
+    <p class="hero-lead">Jelajahi berbagai pilihan kotak karton bergelombang dan kotak lipat BASIC. Pelajari karakteristik material, struktur, dan pilihan finishing untuk menemukan kemasan yang sesuai dengan kebutuhan produk Anda.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="center reveal">
+      <span class="eyebrow">Struktur Kemasan</span>
+      <h2 class="h2">Pilihkan Struktur Kemasan untuk Berbagai Kebutuhan Produk</h2>
+      <p class="lead">BASIC menyediakan dua kategori utama produk kemasan kertas, yaitu kotak karton bergelombang dan kotak lipat. Setiap kategori memiliki karakteristik material dan struktur yang berbeda untuk mendukung kebutuhan pengemasan, penyimpanan, dan distribusi produk.</p>
     </div>
-    <div class="tab-desc" id="tabDesc">Kotak karton bergelombang dirancang untuk melindungi produk selama pengiriman, penyimpanan, dan pengiriman. BASIC menyediakan pilihan kertas kraft putih dan kraft cokelat, dengan struktur tiga dan lima lapis sesuai kebutuhan pengemasan.</div>
+
+    <div class="center">
+      <div class="tab-buttons">
+        <button class="tab-btn active" data-tab="carton">Kotak Karton Bergelombang</button>
+        <button class="tab-btn" data-tab="lipat">Kotak Lipat</button>
+      </div>
+    </div>
+
+    <div class="center"><p class="tab-desc" id="tabDesc">Kotak karton bergelombang dirancang untuk melindungi produk selama penyimpanan, pengangkutan, dan pengiriman. BASIC menyediakan pilihan kertas kraft putih dan kraft cokelat, dengan struktur tiga lapis dan lima lapis sesuai kebutuhan pengemasan.</p></div>
+
     <div class="tab-panels active" id="panel-carton">
-      <div class="tab-panel"><img src="assets/tab1_kraft.jpg" alt="Pilihan Kertas Kraft Putih dan Kraft Cokelat"></div>
-      <div class="tab-panel"><img src="assets/tab2_ukuran.jpg" alt="Ukuran dan Dimensi yang Dapat Disesuaikan"></div>
-      <div class="tab-panel"><img src="assets/tab3_struktur.jpg" alt="Struktur Tiga Lapis dan Lima Lapis"></div>
-      <div class="tab-panel"><img src="assets/tab4_desain.jpg" alt="Pilihan Desain dan Pencetakan Kustom"></div>
+      <div class="feature-card">
+        <img class="fc-img" src="assets/tab1_kraft.jpg" alt="Pilihan Kertas Kraft">
+        <div class="fc-body">
+          <h4>Pilihan Kertas Kraft Putih dan Kraft Cokelat</h4>
+          <small>Tampak bersih dan profesional, cocok untuk makanan retail</small>
+        </div>
+      </div>
+      <div class="feature-card">
+        <img class="fc-img" src="assets/tab2_ukuran.jpg" alt="Ukuran dan Dimensi">
+        <div class="fc-body">
+          <h4>Ukuran dan Dimensi yang Dapat Disesuaikan</h4>
+          <small>Kustom dimensi yang ekonomis untuk kebutuhan pengiriman</small>
+        </div>
+      </div>
+      <div class="feature-card">
+        <img class="fc-img" src="assets/tab3_struktur.jpg" alt="Struktur Lapis">
+        <div class="fc-body">
+          <h4>Struktur Tiga Lapis dan Lima Lapis</h4>
+          <small>Struktur bergelombang yang kokoh untuk perlindungan produk</small>
+        </div>
+      </div>
+      <div class="feature-card">
+        <img class="fc-img" src="assets/tab4_desain.jpg" alt="Desain dan Pencetakan">
+        <div class="fc-body">
+          <h4>Pilihan Desain dan Pencetakan Kustom</h4>
+          <small>Pencetakan fleksibel untuk identitas merek Anda</small>
+        </div>
+      </div>
     </div>
-    <div class="tab-panels" id="panel-lipat" style="display:none">
-      <div class="tab-panel"><img src="assets/tab4_desain.jpg" alt="Pilihan Desain dan Pencetakan Kustom"></div>
-      <div class="tab-panel"><img src="assets/tab2_ukuran.jpg" alt="Ukuran dan Dimensi yang Dapat Disesuaikan"></div>
-      <div class="tab-panel"><img src="assets/tab1_kraft.jpg" alt="Pilihan Kertas Kraft Putih dan Kraft Cokelat"></div>
-      <div class="tab-panel"><img src="assets/tab3_struktur.jpg" alt="Struktur Tiga Lapis dan Lima Lapis"></div>
+
+    <div class="tab-panels" id="panel-lipat">
+      <div class="feature-card">
+        <img class="fc-img" src="assets/tab4_desain.jpg" alt="Desain Kotak Lipat">
+        <div class="fc-body">
+          <h4>Pilihan Desain dan Pencetakan Kustom</h4>
+          <small>Cocok untuk kosmetik, makanan, dan elektronik</small>
+        </div>
+      </div>
+      <div class="feature-card">
+        <img class="fc-img" src="assets/tab2_ukuran.jpg" alt="Ukuran Kotak Lipat">
+        <div class="fc-body">
+          <h4>Ukuran dan Dimensi yang Dapat Disesuaikan</h4>
+          <small>Berbagai ukuran sesuai kebutuhan produk Anda</small>
+        </div>
+      </div>
+      <div class="feature-card">
+        <img class="fc-img" src="assets/tab1_kraft.jpg" alt="Material White Board">
+        <div class="fc-body">
+          <h4>White Board dan Grey Board</h4>
+          <small>Material pilihan untuk kotak lipat yang presisi</small>
+        </div>
+      </div>
+      <div class="feature-card">
+        <img class="fc-img" src="assets/tab3_struktur.jpg" alt="Struktur Kotak Lipat">
+        <div class="fc-body">
+          <h4>Struktur Kokoh dan Rapi</h4>
+          <small>Pembentukan lipatan yang presisi dan rapi</small>
+        </div>
+      </div>
     </div>
   </div>
+</section>
 
-  <!-- 产品展示板块：点击变红 -->
-  <div class="grid-toggle" id="gridToggle" title="点击切换背景色"></div>
-</div>
+<section class="section" style="background:var(--beige);">
+  <div class="container">
+    <div class="center reveal">
+      <span class="eyebrow">Kategori Kemasan</span>
+      <h2 class="h2">Temukan <em>Pilihan Kemasan</em> Sesuai dengan Kebutuhan Bisnis Anda</h2>
+      <p class="lead">BASIC menyediakan solusi kemasan karton untuk berbagai kebutuhan produk dan industri. Mulai dari kemasan serbaguna, produk perlindungan barang hingga karton pengiriman, setiap kebutuhan dapat dievaluasi berdasarkan desain, spesifikasi, dan perlengkapan.</p>
+    </div>
+
+    <div class="product-grid">
+      <div class="product-card">
+        <img class="pc-img" src="assets/card1.jpg" alt="Kemasan Sarung Tangan">
+        <div class="pc-body">
+          <span class="pc-num">01</span>
+          <h4>Kemasan Sarung Tangan</h4>
+          <p>Solusi kemasan karton yang menonjolkan desain higienis dan tahan lama untuk berbagai jenis sarung tangan.</p>
+        </div>
+      </div>
+      <div class="product-card">
+        <img class="pc-img" src="assets/card2.jpg" alt="Kemasan Sabun">
+        <div class="pc-body">
+          <span class="pc-num">02</span>
+          <h4>Kemasan Sabun</h4>
+          <p>Pilihan kemasan karton untuk produk kebersihan, mencegah pengerasan dan kelembapan produk.</p>
+        </div>
+      </div>
+      <div class="product-card">
+        <img class="pc-img" src="assets/card3.jpg" alt="Kemasan Peralatan Rumah Tangga">
+        <div class="pc-body">
+          <span class="pc-num">03</span>
+          <h4>Kemasan Peralatan Rumah Tangga</h4>
+          <p>Solusi kemasan dengan pilihan bahan yang kuat dan desain fungsional untuk perlindungan produk.</p>
+        </div>
+      </div>
+      <div class="product-card">
+        <img class="pc-img" src="assets/card4.jpg" alt="Kemasan Minuman">
+        <div class="pc-body">
+          <span class="pc-num">04</span>
+          <h4>Kemasan Minuman</h4>
+          <p>Inovasi kemasan karton untuk berbagai pilihan minuman dalam berbagai ukuran dan jenis bahan.</p>
+        </div>
+      </div>
+      <div class="product-card">
+        <img class="pc-img" src="assets/card5.jpg" alt="Kemasan Pakaian">
+        <div class="pc-body">
+          <span class="pc-num">05</span>
+          <h4>Kemasan Pakaian</h4>
+          <p>Kemasan karton anti-lembab dan tidak mudah tergores, dengan desain minimalis yang fungsional.</p>
+        </div>
+      </div>
+      <div class="product-card">
+        <img class="pc-img" src="assets/card6.jpg" alt="Kemasan Bahan Berbahaya">
+        <div class="pc-body">
+          <span class="pc-num">06</span>
+          <h4>Kemasan Bahan Berbahaya</h4>
+          <p>Kemasan khusus yang aman dan memenuhi standar pengemasan produk berbahaya.</p>
+        </div>
+      </div>
+      <div class="product-card">
+        <img class="pc-img" src="assets/card7.jpg" alt="Karton Pengiriman">
+        <div class="pc-body">
+          <span class="pc-num">07</span>
+          <h4>Karton Pengiriman</h4>
+          <p>Karton pengiriman untuk melindungi barang selama pengiriman dan penyimpanan, dengan berbagai ukuran.</p>
+        </div>
+      </div>
+      <div class="product-card">
+        <img class="pc-img" src="assets/card8.jpg" alt="Kemasan Produk Perawatan Pribadi">
+        <div class="pc-body">
+          <span class="pc-num">08</span>
+          <h4>Kemasan Produk Perawatan Pribadi</h4>
+          <p>Kemasan karton dengan desain menarik, higienis, dan fungsional untuk produk perawatan pribadi.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="center reveal">
+      <span class="eyebrow">Proses Layanan</span>
+      <h2 class="h2">Kemasan yang Dirancang Sesuai Kebutuhan Anda</h2>
+      <p class="lead">Setiap produk memiliki kebutuhan kemasan yang berbeda. BASIC menawarkan layanan desain kemasan berdasarkan desain, bahan, struktur, material, dan spesifikasi produksi yang beragam.</p>
+    </div>
+
+    <div class="steps">
+      <div class="step">
+        <div class="dot">01</div>
+        <h4>Kirimkan Kebutuhan Anda</h4>
+        <p>Kirimkan contoh, gambar, template, atau informasi produk yang akan dicetak.</p>
+      </div>
+      <div class="step">
+        <div class="dot">&#10003;</div>
+        <h4>Evaluasi Spesifikasi</h4>
+        <p>Tim BASIC mengevaluasi struktur, material, dan kebutuhan produksi berdasarkan proses cetak.</p>
+      </div>
+      <div class="step">
+        <div class="dot">&#9636;</div>
+        <h4>Diskusikan Solusi Kemasan</h4>
+        <p>Diskusikan pilihan kemasan dan spesifikasi yang sesuai dengan kebutuhan produk Anda.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="kontak">
+  <div class="container cta-inner" style="padding:70px 0;">
+    <div class="cta-text">
+      <span class="eyebrow" style="color:#ffb3c0;">Konsultasi</span>
+      <h2>Temukan Solusi Kemasan yang Sesuai untuk Produk Anda</h2>
+      <p>Bagikan kebutuhan kotak karton bergelombang atau kotak lipat Anda kepada tim BASIC. Kami siap meninjau spesifikasi dan mendiskusikan solusi kemasan yang sesuai untuk bisnis Anda.</p>
+    </div>
+    <div class="cta-form">
+      <h3>Hubungi Tim Kami</h3>
+      <div class="form-field"><label>Nama Lengkap</label><input type="text" placeholder="Nama Anda"></div>
+      <div class="form-field"><label>Email</label><input type="email" placeholder="email@perusahaan.com"></div>
+      <div class="form-field"><label>Jenis Kebutuhan</label>
+        <select><option>Kotak Karton Bergelombang</option><option>Kotak Lipat</option><option>Keduanya</option></select>
+      </div>
+      <div class="form-field"><label>Pesan</label><textarea placeholder="Jelaskan kebutuhan kemasan Anda"></textarea></div>
+      <button class="btn btn-primary form-submit">Kirim Permintaan</button>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <a class="brand" href="index.html"><span class="logo-mark">B</span>BASIC<em>.</em></a>
+      <div class="footer-links">
+        <a href="index.html">Beranda</a>
+        <a href="produk.html">Produk</a>
+        <a href="produksi.html">Produksi</a>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 BASIC. PT BASIC INTERNATIONAL SUMATERA. Semua hak dilindungi.</div>
+  </div>
+</footer>
+
 <script>
+var _revs=document.querySelectorAll('.reveal');
+if('IntersectionObserver' in window){
+  _revs.forEach(function(el){el.classList.add('pre');});
+  var observer=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){if(e.isIntersecting){e.target.classList.remove('pre');e.target.classList.add('in');observer.unobserve(e.target);}});
+  },{threshold:.1});
+  _revs.forEach(function(el){observer.observe(el);});
+  setTimeout(function(){_revs.forEach(function(el){el.classList.remove('pre');el.classList.add('in');});},2000);
+}
+
 (function(){
-  var desc={
-    carton:'Kotak karton bergelombang dirancang untuk melindungi produk selama pengiriman, penyimpanan, dan pengiriman. BASIC menyediakan pilihan kertas kraft putih dan kraft cokelat, dengan struktur tiga dan lima lapis sesuai kebutuhan pengemasan.',
-    lipat:'Kotak lipat cocok untuk produk kebutuhan sehari-hari seperti kosmetik, makanan, dan elektronik. Tersedia pilihan desain dan pencetakan kustom sesuai kebutuhan produk Anda.'
+  var descs={
+    carton:'Kotak karton bergelombang dirancang untuk melindungi produk selama penyimpanan, pengangkutan, dan pengiriman. BASIC menyediakan pilihan kertas kraft putih dan kraft cokelat, dengan struktur tiga lapis dan lima lapis sesuai kebutuhan pengemasan.',
+    lipat:'Kotak lipat cocok untuk produk kebutuhan sehari-hari seperti kosmetik, makanan, dan elektronik. Tersedia pilihan white board dan grey board dengan desain serta pencetakan kustom sesuai kebutuhan produk Anda.'
   };
   document.querySelectorAll('.tab-btn').forEach(function(btn){
-    btn.onclick=function(){
+    btn.addEventListener('click',function(){
       document.querySelectorAll('.tab-btn').forEach(function(b){b.classList.remove('active');});
       btn.classList.add('active');
-      document.querySelectorAll('.tab-panels').forEach(function(p){p.classList.remove('active');p.style.display='none';});
-      var panel=document.getElementById('panel-'+btn.dataset.tab);
-      panel.style.display='grid';panel.classList.add('active');
-      document.getElementById('tabDesc').textContent=desc[btn.dataset.tab];
-    };
+      document.querySelectorAll('.tab-panels').forEach(function(p){p.classList.remove('active');});
+      document.getElementById('panel-'+btn.dataset.tab).classList.add('active');
+      document.getElementById('tabDesc').textContent=descs[btn.dataset.tab];
+    });
   });
-  document.getElementById('gridToggle').onclick=function(){this.classList.toggle('red');};
 })();
+
+document.querySelectorAll('.product-card').forEach(function(card){
+  card.addEventListener('click',function(){card.classList.toggle('red');});
+});
 </script>
 </body>
 </html>

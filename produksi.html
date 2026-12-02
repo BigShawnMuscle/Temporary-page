@@ -3,48 +3,226 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BASIC – 生产页 1.3</title>
+<title>BASIC — Kapabilitas Manufaktur yang Andal</title>
 <link rel="stylesheet" href="style.css">
-<style>
-.page{width:705px;}
-.process-overlay{top:38.1%;height:12.5%;}
-.process-arrow{top:88%;}
-.process-arrow.prev{left:43%;}
-.process-arrow.next{right:43%;}
-.process-circle{width:14%;}
-.process-circle.center{width:22%;}
-</style>
 </head>
 <body>
-<div class="page">
-  <img class="bg" src="assets/p13.jpg" alt="BASIC production page">
 
-  <!-- 内部生产流程圆形轮播 -->
-  <div class="process-overlay">
-    <button class="process-arrow prev" id="procPrev" aria-label="previous">‹</button>
-    <div class="process-stage" id="procStage">
-      <div class="process-circle"><img src="assets/circle1.png" alt="Pencetakan"></div>
-      <div class="process-circle"><img src="assets/circle2.png" alt="Pemotongan Pola"></div>
-      <div class="process-circle center"><img src="assets/circle3.png" alt="Pembuatan Lipatan"></div>
-      <div class="process-circle"><img src="assets/circle4.png" alt="Pelipatan"></div>
-      <div class="process-circle"><img src="assets/circle5.png" alt="Perekatan"></div>
-    </div>
-    <button class="process-arrow next" id="procNext" aria-label="next">›</button>
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a class="brand" href="index.html"><span class="logo-mark">B</span>BASIC<em>.</em></a>
+    <nav class="nav">
+      <a href="index.html">Beranda</a>
+      <a href="produk.html">Produk</a>
+      <a href="produksi.html" class="active">Produksi</a>
+      <a href="index.html#faq">FAQ</a>
+    </nav>
+    <a class="nav-cta" href="index.html#kontak">Hubungi Kami</a>
   </div>
-</div>
+</header>
+
+<section class="hero">
+  <div class="hero-bg" style="background-image:url('assets/p13_hero.jpg')"></div>
+  <div class="container hero-inner">
+    <span class="eyebrow">Kapabilitas Produksi</span>
+    <h1>Kapabilitas Manufaktur yang Andal</h1>
+    <p class="hero-lead">Didukung fasilitas produksi yang luas, proses manufaktur internal, dan sistem pengendalian mutu, BASIC siap mendukung kebutuhan produksi kemasan dalam berbagai skala.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="grid grid-2" style="align-items:center;gap:50px;">
+      <div class="reveal">
+        <img src="assets/p13_factory.jpg" alt="Fasilitas Produksi BASIC" style="border-radius:var(--radius-lg);box-shadow:var(--shadow-lg);width:100%;height:360px;object-fit:cover;">
+      </div>
+      <div class="reveal">
+        <span class="eyebrow">Fasilitas Produksi</span>
+        <h2 class="h2">Fasilitas Produksi Kemasan BASIC di Indonesia</h2>
+        <p class="lead">PT BASIC INTERNATIONAL SUMATERA mengoperasikan fasilitas produksi kemasan kertas di Kawasan Ekonomi Khusus Sei Mangkei, Kabupaten Sukabumi, Jawa Barat, Indonesia. Fasilitas ini merupakan pusat produksi karton bergelombang dan kotak lipat untuk memenuhi kebutuhan kemasan pelanggan bisnis di berbagai industri.</p>
+        <div class="grid grid-2" style="margin-top:26px;">
+          <div>
+            <div style="font-size:34px;font-weight:800;color:var(--red);">25.000 m²</div>
+            <div style="font-weight:700;margin-top:4px;">Luas Area Penggunaan</div>
+            <div style="font-size:13px;color:var(--gray);margin-top:4px;">Area gudang yang mendukung seluruh kegiatan proses produksi.</div>
+          </div>
+          <div>
+            <div style="font-size:34px;font-weight:800;color:var(--red);">Gudang</div>
+            <div style="font-weight:700;margin-top:4px;">Fasilitas Pergudangan</div>
+            <div style="font-size:13px;color:var(--gray);margin-top:4px;">Penyimpanan, penyiapan, dan pengelolaan pesanan pengiriman.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--beige);">
+  <div class="container">
+    <div class="center reveal">
+      <span class="eyebrow">Kapabilitas</span>
+      <h2 class="h2">Kapabilitas <em>Produksi Kemasan</em></h2>
+      <p class="lead">BASIC melayani kebutuhan kemasan untuk berbagai produk mulai dari makanan, minuman, kebutuhan rumah tangga, produk perawatan pribadi, hingga kebutuhan sanitasi. Setiap kebutuhan memiliki karakteristik kemasan, spesifikasi, serta jenis pengemasan yang berbeda.</p>
+    </div>
+  </div>
+</section>
+
+<section class="process-section">
+  <div class="container">
+    <div class="center reveal">
+      <span class="eyebrow" style="color:#ffb3c0;">Proses Produksi Internal</span>
+      <h2 class="h2" style="color:#fff;">Proses Produksi <em style="color:#ff8fa3;">Internal</em></h2>
+      <p class="lead" style="color:rgba(255,255,255,.75);">Klik panah atau lingkaran untuk menjelajahi setiap tahapan proses produksi kemasan BASIC.</p>
+    </div>
+
+    <div class="process-stage" id="processStage">
+      <div class="p-circle"><img src="assets/proc1.png" alt="Pencetakan"></div>
+      <div class="p-circle"><img src="assets/proc2.png" alt="Pemotongan Pola"></div>
+      <div class="p-circle center"><img src="assets/proc3.png" alt="Pembuatan Lipatan"></div>
+      <div class="p-circle"><img src="assets/proc4.png" alt="Pelipatan"></div>
+      <div class="p-circle"><img src="assets/proc5.png" alt="Pewarnaan"></div>
+    </div>
+
+    <div class="process-arrows">
+      <button class="arrow-btn" id="procPrev" aria-label="Sebelumnya">&#8249;</button>
+      <button class="arrow-btn" id="procNext" aria-label="Berikutnya">&#8250;</button>
+    </div>
+
+    <div class="center" style="margin-top:34px;">
+      <div id="procTitle" style="font-size:20px;font-weight:800;color:#fff;">Pembuatan Lipatan</div>
+      <div id="procDesc" style="font-size:14.5px;color:rgba(255,255,255,.75);max-width:560px;margin:10px auto 0;">Pembentukan garis lipatan pada material untuk memudahkan proses pembentukan kotak.</div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="center reveal">
+      <span class="eyebrow">Pengendalian Mutu</span>
+      <h2 class="h2">Pengendalian Mutu dan <em>Pemeriksaan Produk</em></h2>
+      <p class="lead">Pemeriksaan mencakup pemilihan bahan baku dan produk untuk memastikan kesesuaian dengan spesifikasi serta pencegahan pencemaran. Pemeriksaan meliputi material, proses, hasil cetak, kondisi file, dan hasil akhir sebelum dikirim.</p>
+    </div>
+
+    <div class="quality-wrap">
+      <div class="quality-photo reveal">
+        <img src="assets/p13_quality.jpg" alt="Pemeriksaan mutu">
+      </div>
+      <div class="quality-list reveal">
+        <div class="quality-item"><span class="q-num">01</span><div><h4>Gramatur Kertas</h4><p>Pengukuran berat kertas per satuan luas untuk konsistensi material.</p></div></div>
+        <div class="quality-item"><span class="q-num">02</span><div><h4>Ketebalan Kertas</h4><p>Verifikasi ketebalan kertas sesuai spesifikasi produksi.</p></div></div>
+        <div class="quality-item"><span class="q-num">03</span><div><h4>Kadar Air</h4><p>Kontrol kadar air untuk menjaga kualitas dan ketahanan karton.</p></div></div>
+        <div class="quality-item"><span class="q-num">04</span><div><h4>Kepadatan Kertas</h4><p>Pengukuran kepadatan untuk kekuatan dan kekokohan kemasan.</p></div></div>
+        <div class="quality-item"><span class="q-num">05</span><div><h4>Kekuatan Kertas</h4><p>Uji kekuatan tarik dan daya tahan material karton.</p></div></div>
+        <div class="quality-item"><span class="q-num">06</span><div><h4>Kondisi Visual Material</h4><p>Pemeriksaan visual untuk memastikan hasil cetak dan finishing sempurna.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--beige);">
+  <div class="container">
+    <div class="center reveal">
+      <span class="eyebrow">Sertifikasi</span>
+      <h2 class="h2">Sertifikasi Produk <em>Kemasan</em></h2>
+      <p class="lead">Standar yang diakui untuk memastikan kualitas, keamanan, dan tanggung jawab sosial.</p>
+    </div>
+
+    <div class="cert-grid">
+      <div class="cert-card reveal">
+        <div class="cert-logo" style="background:#2e9e5b;">FSC</div>
+        <h4>FSC Chain of Custody</h4>
+        <small>Certified Material Usage</small>
+        <ul><li>Kemasan Karton</li><li>Kemasan Karton Bergelombang</li></ul>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-logo" style="background:#7b3fa0;">HALAL</div>
+        <h4>Sertifikasi Halal</h4>
+        <small>Sertifikasi Produk Kemasan</small>
+        <ul><li>Kemasan Karton Luar</li><li>Kotak Dalam</li></ul>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-logo" style="background:#1f6fd6;">amfori</div>
+        <h4>amfori BSCI</h4>
+        <small>Audit Tanggung Jawab Sosial</small>
+        <ul><li>Perlindungan Pekerja</li><li>Keselamatan dan Kesehatan Kerja</li></ul>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-logo" style="background:#0f5f8a;">WRAP</div>
+        <h4>WRAP</h4>
+        <small>Audit Tanggung Jawab Sosial</small>
+        <ul><li>Hak dan Perlindungan Pekerja</li><li>Protokol Kebersihan</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="kontak">
+  <div class="container cta-inner" style="padding:70px 0;">
+    <div class="cta-text">
+      <span class="eyebrow" style="color:#ffb3c0;">Konsultasi</span>
+      <h2>Mari Diskusikan Kebutuhan Kemasan Anda</h2>
+      <p>Sedang mencari mitra manufaktur untuk kebutuhan kemasan karton? Tim BASIC siap membantu mewujudkan kebutuhan kotak karton bergelombang dan kotak lipat berdasarkan spesifikasi produk Anda. Sampaikan kebutuhan kemasan Anda melalui formulir di samping, tim kami akan meninjau informasi dan menghubungi Anda.</p>
+    </div>
+    <div class="cta-form">
+      <h3>Hubungi Tim Kami</h3>
+      <div class="form-field"><label>Nama Lengkap</label><input type="text" placeholder="Nama Anda"></div>
+      <div class="form-field"><label>Email</label><input type="email" placeholder="email@perusahaan.com"></div>
+      <div class="form-field"><label>Jenis Kebutuhan</label>
+        <select><option>Kotak Karton Bergelombang</option><option>Kotak Lipat</option><option>Keduanya</option></select>
+      </div>
+      <div class="form-field"><label>Pesan</label><textarea placeholder="Jelaskan kebutuhan kemasan Anda"></textarea></div>
+      <button class="btn btn-primary form-submit">Kirim Permintaan</button>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <a class="brand" href="index.html"><span class="logo-mark">B</span>BASIC<em>.</em></a>
+      <div class="footer-links">
+        <a href="index.html">Beranda</a>
+        <a href="produk.html">Produk</a>
+        <a href="produksi.html">Produksi</a>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 BASIC. PT BASIC INTERNATIONAL SUMATERA. Semua hak dilindungi.</div>
+  </div>
+</footer>
+
 <script>
+var _revs=document.querySelectorAll('.reveal');
+if('IntersectionObserver' in window){
+  _revs.forEach(function(el){el.classList.add('pre');});
+  var observer=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){if(e.isIntersecting){e.target.classList.remove('pre');e.target.classList.add('in');observer.unobserve(e.target);}});
+  },{threshold:.1});
+  _revs.forEach(function(el){observer.observe(el);});
+  setTimeout(function(){_revs.forEach(function(el){el.classList.remove('pre');el.classList.add('in');});},2000);
+}
+
 (function(){
-  var circles=[].slice.call(document.querySelectorAll('.process-circle'));
+  var circles=[].slice.call(document.querySelectorAll('.p-circle'));
+  var titles=['Pencetakan','Pemotongan Pola','Pembuatan Lipatan','Pelipatan','Pewarnaan'];
+  var descs=[
+    'Pencetakan desain pada material karton sesuai spesifikasi dan identitas merek pelanggan.',
+    'Pemotongan material menjadi pola kemasan yang presisi sesuai dimensi produk.',
+    'Pembentukan garis lipatan pada material untuk memudahkan proses pembentukan kotak.',
+    'Pelipatan material menjadi bentuk kotak yang kokoh dan rapi.',
+    'Pewarnaan dan finishing akhir untuk tampilan kemasan yang menarik dan tahan lama.'
+  ];
   var center=2;
   function render(){
     circles.forEach(function(c,i){
       c.classList.toggle('center',i===center);
-      c.style.order=(i-center+7)%5;
+      c.style.order=((i-center+5)%5);
     });
+    document.getElementById('procTitle').textContent=titles[center];
+    document.getElementById('procDesc').textContent=descs[center];
   }
   document.getElementById('procPrev').onclick=function(){center=(center+4)%5;render();};
   document.getElementById('procNext').onclick=function(){center=(center+1)%5;render();};
-  circles.forEach(function(c,i){c.onclick=function(){center=i;render();};});
+  circles.forEach(function(c,i){c.addEventListener('click',function(){center=i;render();});});
   render();
 })();
 </script>
